@@ -50,7 +50,7 @@ pub fn build(b: *std.Build) void {
     all_step.dependOn(test_step);
     all_step.dependOn(example_step);
 
-    b.default_step.dependOn(all_step);
+    b.package.default_step.dependOn(all_step);
 }
 
 const std = @import("std");
